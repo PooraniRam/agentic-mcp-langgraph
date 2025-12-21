@@ -1,0 +1,15 @@
+[project]
+name = "agentic-mcp-langgraph"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "ipykernel>=7.1.0",
+    "langchain>=1.1.3",
+    "langchain-groq>=1.1.1",
+    "langchain-tavily>=0.2.15",
+    "langgraph>=1.0.4",
+    "langsmith>=0.4.58",
+    "python-dotenv>=1.2.1",
+]
